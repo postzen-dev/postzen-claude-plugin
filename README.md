@@ -34,15 +34,6 @@ Don't have a PostZen account? Sign up at [postzen.dev](https://www.postzen.dev/?
 
 Publishing is an outward-facing action: the skills always show you the final per-platform content and timing and ask for confirmation before anything goes live. Drafts never require confirmation.
 
-## Development
-
-```bash
-git clone https://github.com/postzen-dev/postzen-claude-plugin
-claude --plugin-dir ./postzen-claude-plugin
-```
-
-Run `/reload-plugins` after editing to pick up changes, and `claude plugin validate ./postzen-claude-plugin` before submitting.
-
 ## Links
 
 - [PostZen](https://www.postzen.dev/?utm_source=claude&utm_medium=plugin&utm_campaign=postzen-claude-plugin) · [Dashboard](https://app.postzen.dev/?utm_source=claude&utm_medium=plugin&utm_campaign=postzen-claude-plugin) · [API docs](https://docs.postzen.dev) · [Status](https://status.postzen.dev)
