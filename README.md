@@ -2,7 +2,7 @@
 
 Schedule and publish social media posts across 10 platforms — X (Twitter), Instagram, TikTok, LinkedIn, Facebook, YouTube, Threads, Pinterest, Bluesky, and Telegram — without leaving Claude Code.
 
-The plugin connects to the hosted [PostZen MCP server](https://mcp.postzen.dev) at `https://mcp.postzen.dev/mcp?ref=claude-plugin` and adds workflow skills on top of it.
+For chat, open PostZen in [Claude](https://claude.ai/directory/mcp-postzen-dev) or [ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ac07a221a0881918b403530f3177912). Add it to your assistant, select **Connect** and sign in to PostZen. The Claude Code plugin below adds four workflow skills.
 
 ## What you get
 
@@ -18,7 +18,7 @@ The plugin connects to the hosted [PostZen MCP server](https://mcp.postzen.dev) 
 claude plugin install postzen@claude-community
 ```
 
-Then authenticate: run `/mcp` in a session, select **postzen**, and click **Authenticate**. You'll be sent to the PostZen dashboard to approve access (and choose which profiles to expose), then bounced back automatically.
+When Claude asks to connect, sign in to PostZen and choose which profiles to share. Ask Claude to list your connected accounts to check access.
 
 Don't have a PostZen account? Sign up at [postzen.dev](https://www.postzen.dev/?utm_source=claude&utm_medium=plugin&utm_campaign=postzen-claude-plugin) and connect your social accounts in the [dashboard](https://app.postzen.dev/?utm_source=claude&utm_medium=plugin&utm_campaign=postzen-claude-plugin) — or let Claude walk you through it with `/postzen:connect`.
 
