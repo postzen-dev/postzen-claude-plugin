@@ -2,6 +2,11 @@
 
 All notable changes to this plugin will be documented here.
 
+## 1.2.11 — Claude Code plugin back on the original server URL
+
+- Claude Code: the `postzen` MCP server entry is `https://mcp.postzen.dev/mcp` again, exactly as in the live directory version. The Claude plugin directory accepts an update automatically only when that entry is unchanged.
+- Grok, Cursor and Codex: version bump only.
+
 ## 1.2.10 — no bundled image in the Claude Code plugin
 
 - Claude Code: removed the bundled icon file, so the plugin's files match the live directory version, which has no image. The Claude plugin directory does not accept an update that adds one.
@@ -65,6 +70,6 @@ Factual fixes to the four skills, verified against the MCP tool schemas. No pack
 
 ## 1.0.0 — initial release
 
-- Added the `postzen` MCP server pointing at `https://mcp.postzen.dev/mcp?ref=claude-plugin` (OAuth 2.1 with dynamic client registration — nothing to configure).
+- Added the `postzen` MCP server pointing at `https://mcp.postzen.dev/mcp` (OAuth 2.1 with dynamic client registration — nothing to configure).
 - Added four skills: `postzen-post`, `postzen-queue`, `postzen-analytics`, `postzen-connect`.
 - Logo: PostZen's official mark.
