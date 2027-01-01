@@ -1,7 +1,7 @@
 {
   "name": "postzen",
-  "description": "Schedule and publish social media posts across 9 platforms (X, Instagram, TikTok, LinkedIn, Facebook, YouTube, Threads, Pinterest, Telegram) from Claude Code, with queue management and analytics reports.",
-  "version": "1.2.11",
+  "description": "Schedule and publish social media posts across 9 platforms (X, Instagram, TikTok, LinkedIn, Facebook, YouTube, Threads, Pinterest, Telegram) from Claude Code, with queue management and analytics reports. Its tools can publish and delete posts, send replies and direct messages, and connect or disconnect your social accounts.",
+  "version": "1.2.12",
   "author": {
     "name": "PostZen",
     "url": "https://www.postzen.dev"
