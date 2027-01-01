@@ -1,6 +1,6 @@
 ---
 name: post
-description: Create, schedule, or queue a social media post with PostZen. Use when the user wants to post, schedule, cross-post, or draft content for X (Twitter), Instagram, TikTok, LinkedIn, Facebook, YouTube, Threads, Pinterest, Bluesky, or Telegram.
+description: Create, schedule, or queue a social media post with PostZen. Use when the user wants to post, schedule, cross-post, or draft content for X (Twitter), Instagram, TikTok, LinkedIn, Facebook, YouTube, Threads, Pinterest, or Telegram.
 ---
 
 # Post with PostZen
@@ -15,9 +15,8 @@ Publish or schedule the user's content using the PostZen MCP tools provided by t
    - **LinkedIn**: longer-form is fine; professional tone; line breaks improve readability.
    - **Instagram / TikTok / YouTube / Pinterest**: media is required — a text-only post cannot publish there. If the user gave no media, either drop the platform (confirm first) or save as draft.
    - **Pinterest**: pins need a board; the account's default board is used unless the user picks one (`getPinterestBoards` / `listPinterestBoardsForSelection`).
-   - **Bluesky**: 300 chars.
    - **AI-made media**: if the media is AI-generated or AI-edited (AI clones, AI video or images), set the platform's AI label on that target's `settings` when you create the post: `isAiGenerated: true` on Instagram (the "AI info" label; feed, reel, story, carousel) and `isAigc: true` on TikTok (direct posts only; a TikTok draft with `uploadAsDraft` can't carry it). Neither label can be added through the API after publishing. If it's unclear whether the media is AI-made, ask.
-   - Platform value strings: `x` (alias `twitter`), `instagram`, `tiktok`, `linkedin`, `facebook`, `youtube`, `threads`, `pinterest`, `bluesky`, `telegram`.
+   - Platform value strings: `x` (alias `twitter`), `instagram`, `tiktok`, `linkedin`, `facebook`, `youtube`, `threads`, `pinterest`, `telegram`.
 3. **Handle media.** For local files, call `createMediaPresign`, upload the file with an HTTP `PUT` to the returned `uploadUrl`, then reference the returned `publicUrl` in the post's `mediaItems`. Already-hosted public URLs can be referenced directly (direct image/video file URLs up to 100 MB; Drive/Dropbox-style share links return HTML and fail).
 4. **Choose the timing — exactly one of:**
    - `publishNow: true` — publishes immediately.

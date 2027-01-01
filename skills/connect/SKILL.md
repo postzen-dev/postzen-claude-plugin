@@ -1,6 +1,6 @@
 ---
 name: connect
-description: Connect a new social media account to PostZen (X, Instagram, TikTok, LinkedIn, Facebook, YouTube, Threads, Pinterest, Bluesky, Telegram) or review/disconnect existing connections.
+description: Connect a new social media account to PostZen (X, Instagram, TikTok, LinkedIn, Facebook, YouTube, Threads, Pinterest, Telegram) or review/disconnect existing connections.
 ---
 
 # Connect a social account to PostZen
@@ -15,7 +15,7 @@ Walk the user through linking a social account so posts can target it, using the
    - A `connected` status proves auth, not publishing. If the user is connecting because publishing failed, suggest a quick test post (a draft, or a real post they confirm) to exercise the publish path. Sometimes users will forget to approve all permissions requested by the platform's OAuth flow.
 4. **Platform-specific follow-ups:**
    - **Pinterest**: after connecting, a default board should be selected — use `listPinterestBoardsForSelection` and `selectPinterestBoard` (or `createPinterestBoard` for a new one). Both take the `state` from `createConnectUrl`, which stays valid for board selection for 30 minutes from when the connect URL was created, so do this right after connecting.
-   - **Bluesky**: does not use OAuth — the `authUrl` is a PostZen-hosted sign-in page where the user enters their Bluesky handle and a separate app-only login they create in Bluesky under Settings → Privacy and Security (not their main account login); the connection completes when they submit it. Never ask the user to paste that login into this chat.
+   - **Bluesky**: not available through this plugin. Don't call `createConnectUrl` for Bluesky; tell the user it can't be connected here.
    - **Telegram**: no OAuth either — the `authUrl` is a PostZen-hosted page that issues a short-lived access code. The user adds @PostZenScheduleBot as an administrator of their channel or group and sends that code to the bot; the connection completes when the bot receives it.
 
 ## Disconnecting
