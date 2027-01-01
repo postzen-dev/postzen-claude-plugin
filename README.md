@@ -2,7 +2,7 @@
 
 Schedule and publish social media posts across 9 platforms — X (Twitter), Instagram, TikTok, LinkedIn, Facebook, YouTube, Threads, Pinterest, and Telegram — without leaving Claude Code.
 
-For chat, open PostZen in [Claude](https://claude.ai/directory/mcp-postzen-dev) or [ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ac07a221a0881918b403530f3177912). Add it to your assistant, select **Connect** and sign in to PostZen. The Claude Code plugin below adds four workflow skills.
+This plugin adds four workflow skills to Claude Code. For chat in Claude, add the PostZen connector from the directory instead, select **Connect** and sign in to PostZen.
 
 ## What you get
 
@@ -10,17 +10,13 @@ For chat, open PostZen in [Claude](https://claude.ai/directory/mcp-postzen-dev) 
 - **`/postzen:queue`** — set up recurring posting slots (at your best-performing times), preview upcoming posts, and fill the queue.
 - **`/postzen:analytics`** — a readable analytics summary: post performance, follower growth, daily metrics.
 - **`/postzen:connect`** — guided flow to link a new social account.
-- **More than 100 MCP tools** for everything else: queue management, comments and messages, Pinterest boards, webhooks, profiles, media uploads, and more. Claude picks these up automatically. [What the PostZen tools can do](#what-the-postzen-tools-can-do) lists what they can change.
+- **More than 100 MCP tools** for everything else: queue management, comments and messages, Pinterest boards, webhooks, profiles, media uploads, and more. Claude picks these up automatically. The section "What the PostZen tools can do" below lists what they can change.
 
-## Install
+## Get started
 
-```bash
-claude plugin install postzen@claude-community
-```
+Add the plugin from its page in the Claude directory. When Claude asks to connect, sign in to PostZen and choose which profiles to share. Ask Claude to list your connected accounts to check access.
 
-When Claude asks to connect, sign in to PostZen and choose which profiles to share. Ask Claude to list your connected accounts to check access.
-
-Don't have a PostZen account? Sign up at [postzen.dev](https://www.postzen.dev/?utm_source=claude&utm_medium=plugin&utm_campaign=postzen-claude-plugin) and connect your social accounts in the [dashboard](https://app.postzen.dev/?utm_source=claude&utm_medium=plugin&utm_campaign=postzen-claude-plugin) — or let Claude walk you through it with `/postzen:connect`.
+No PostZen account yet? Sign up on the PostZen website, then connect your social accounts in the PostZen dashboard, or let Claude walk you through it with `/postzen:connect`.
 
 ## Example prompts
 
@@ -47,12 +43,7 @@ Publishing is an outward-facing action: the skills always show you the final per
 
 ## Data and privacy
 
-The plugin runs nothing on your computer. It has no hooks and no scripts, only the four skills and the connection to PostZen's server. What you ask for goes to PostZen: the text of your posts, replies and messages, your schedules, and any media file you choose to attach, which Claude uploads to PostZen's storage. PostZen sends that content on to the social platforms you post to. The plugin contacts no other service. See PostZen's [privacy policy](https://www.postzen.dev/privacy).
-
-## Links
-
-- [PostZen](https://www.postzen.dev/?utm_source=claude&utm_medium=plugin&utm_campaign=postzen-claude-plugin) · [Dashboard](https://app.postzen.dev/?utm_source=claude&utm_medium=plugin&utm_campaign=postzen-claude-plugin) · [API docs](https://docs.postzen.dev) · [Status](https://status.postzen.dev)
-- Prefer a raw API? See the [agent quickstart](https://www.postzen.dev/agent-quickstart.md), the [Node SDK](https://www.npmjs.com/package/@postzen/node), [Python SDK](https://pypi.org/project/postzen-sdk/), or [CLI](https://www.npmjs.com/package/@postzen/cli).
+The plugin is four skills and a connection to PostZen's server, and nothing else. What you ask for goes to PostZen: the text of your posts, replies and messages, your schedules, and any media file you choose to attach, which Claude uploads to PostZen's storage. PostZen sends that content on to the social platforms you post to. The plugin contacts no other service. PostZen's privacy policy is on the PostZen website.
 
 ## License
 
